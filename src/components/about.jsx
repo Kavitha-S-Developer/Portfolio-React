@@ -10,8 +10,8 @@ function About() {
     line3:"Eager to contribute to dynamic teams and learn from experienced professionals in real-world web development environments."
   }
   return (
-   <section className='flex flex-col md:flex-row bg-secondary px-5' id="about">
-    <div className=' md:w-1/2 '>
+   <section className='flex flex-col md:flex-col lg:flex-row bg-secondary px-5' id="about">
+    <div className='lg:w-1/2 md:w-full items-center  '>
         <img src={about} alt="" className='w-1/2 pb-5  pt-10' />
         </div>
     <div className='md:w-1/2 flex justify-center'> 

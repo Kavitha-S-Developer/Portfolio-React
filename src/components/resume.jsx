@@ -1,5 +1,5 @@
 import React from 'react'
-import profile from '../assets/profileimage@.jpg'
+
 import myresume from '../assets/MyResume.pdf'
 import resume from '../assets/resume.png'
 
